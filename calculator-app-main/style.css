@@ -1,0 +1,57 @@
+body {
+  background-color: hsl(222, 26%, 31%);
+  color: white;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  font-family: 'League Spartan', sans-serif;
+}
+
+.calculator {
+  background-color: hsl(223, 31%, 20%);
+  padding: 1.5rem;
+  border-radius: 10px;
+  width: 300px;
+}
+
+.display {
+  background-color: hsl(224, 36%, 15%);
+  text-align: right;
+  padding: 1rem;
+  border-radius: 5px;
+  font-size: 2rem;
+  margin-bottom: 1rem;
+  overflow-x: auto;
+}
+
+.buttons {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 10px;
+}
+
+button {
+  background-color: hsl(30, 25%, 89%);
+  border: none;
+  border-radius: 5px;
+  font-size: 1.2rem;
+  padding: 0.8rem;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+button:hover {
+  background-color: hsl(28, 16%, 65%);
+}
+
+.del, .reset {
+  background-color: hsl(225, 21%, 49%);
+  color: white;
+}
+
+.equal {
+  background-color: hsl(6, 63%, 50%);
+  color: white;
+  grid-column: span 2;
+}
